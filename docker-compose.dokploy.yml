@@ -154,7 +154,7 @@ services:
         - billionmail-network
 
     core-billionmail:
-      image: billionmail/core:4.9.3
+      image: billionmail/core:4.9.5
       hostname: core-manage
       depends_on:
         - pgsql-billionmail
